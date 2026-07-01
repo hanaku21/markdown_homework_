@@ -278,3 +278,592 @@ For example, heavy traffic or bad weather may increase delivery time, while an u
 The Food Delivery System connects customers, restaurants, delivery riders, and payment providers through one platform. It simplifies food ordering, payment, and delivery while providing real-time updates throughout the process. By improving convenience and efficiency, the system benefits both customers and businesses.
 
 ---
+
+
+# 🏨 2. Hotel Reservation System
+
+## 📌 Overview
+
+A **Hotel Reservation System** is an information system that allows guests to search for hotels, check room availability, make reservations, and complete payments online. It helps hotels manage room bookings, customer information, and reservation records efficiently.
+
+Today, many travelers use hotel reservation systems because they provide a convenient way to compare prices, view room details, and book accommodations anytime and anywhere.
+
+### Real-world Examples
+
+- Agoda
+- Booking.com
+- Expedia
+- Hotels.com
+
+---
+
+## 🔄 How the System Works
+
+```text
+Guest
+    │
+    ▼
+Search Hotels
+    │
+    ▼
+Select Room
+    │
+    ▼
+Enter Guest Information
+    │
+    ▼
+Payment
+    │
+    ▼
+Booking Confirmation
+    │
+    ▼
+Check-in at Hotel
+```
+
+The process begins when a guest searches for available hotels. After selecting a room, the guest enters personal information and completes the payment. The system confirms the reservation and stores the booking information for the hotel.
+
+---
+
+## 👥 Stakeholders
+
+| Stakeholder | Responsibility | Why They Are Important |
+|-------------|----------------|------------------------|
+| Guest | Searches and books hotel rooms. | Receives the accommodation service. |
+| Hotel Staff | Manages reservations and guest check-in. | Ensures booking information is accurate. |
+| Hotel Manager | Monitors occupancy and room availability. | Supports business operations. |
+| Payment Provider | Processes online payments. | Ensures secure transactions. |
+| Administrator | Maintains the reservation system. | Keeps the system operating correctly. |
+
+---
+
+## 📥 Input → ⚙️ Process → 📤 Output
+
+### Inputs
+
+| Input | Description |
+|-------|-------------|
+| Guest Information | Stores customer details for the reservation. |
+| Check-in & Check-out Dates | Determines room availability. |
+| Room Selection | Identifies the chosen room type. |
+| Payment Details | Completes the booking transaction. |
+
+### Processes
+
+1. Search available rooms.
+2. Verify room availability.
+3. Save reservation information.
+4. Process payment.
+5. Confirm the booking.
+
+### Outputs
+
+| Output | Description |
+|--------|-------------|
+| Booking Confirmation | Confirms the reservation. |
+| Reservation Record | Stores booking information. |
+| Payment Receipt | Confirms payment. |
+
+---
+
+## 🧩 Main Components
+
+| Component | Purpose |
+|-----------|---------|
+| Booking Website/App | Allows guests to make reservations. |
+| Reservation Database | Stores guest and booking information. |
+| Payment Gateway | Processes payments securely. |
+| Hotel Management System | Manages room availability and reservations. |
+
+---
+
+## 🌍 Environment
+
+External factors affecting the system include:
+
+- Internet connection
+- Room availability
+- Seasonal demand
+- Payment services
+
+---
+
+## 💡 Summary
+
+A Hotel Reservation System helps guests book accommodations quickly and conveniently while allowing hotels to manage reservations, room availability, and customer information efficiently.
+
+---
+
+# 🏥 3. Hospital Information System
+
+## 📌 Overview
+
+A **Hospital Information System (HIS)** is an integrated information system that manages patient information, appointments, medical records, treatments, laboratory results, and billing. It helps healthcare professionals provide accurate, efficient, and organized medical services.
+
+By storing patient information in one system, hospitals can improve communication, reduce paperwork, and provide better patient care.
+
+### Real-world Examples
+
+- Hospital Information System (HIS)
+- Electronic Medical Record (EMR)
+- Electronic Health Record (EHR)
+
+---
+
+## 🔄 How the System Works
+
+```text
+Patient
+    │
+    ▼
+Registration
+    │
+    ▼
+Appointment
+    │
+    ▼
+Doctor Examination
+    │
+    ▼
+Treatment
+    │
+    ▼
+Billing
+    │
+    ▼
+Patient Discharge
+```
+
+Patients first register at the hospital before meeting a doctor. Medical information is recorded during the examination and treatment process. After treatment is completed, the billing system generates the payment information before the patient is discharged.
+
+---
+
+## 👥 Stakeholders
+
+| Stakeholder | Responsibility | Why They Are Important |
+|-------------|----------------|------------------------|
+| Patient | Receives healthcare services. | The main recipient of medical care. |
+| Doctor | Diagnoses and treats patients. | Makes medical decisions. |
+| Nurse | Assists doctors and cares for patients. | Supports patient treatment. |
+| Pharmacist | Dispenses medication. | Ensures correct medication is provided. |
+| Hospital Staff | Registers patients and manages billing. | Keeps hospital operations organized. |
+
+---
+
+## 📥 Input → ⚙️ Process → 📤 Output
+
+### Inputs
+
+| Input | Description |
+|-------|-------------|
+| Patient Information | Identifies the patient. |
+| Medical History | Supports diagnosis and treatment. |
+| Appointment Details | Schedules medical services. |
+| Insurance Information | Supports payment processing. |
+
+### Processes
+
+1. Register the patient.
+2. Record medical history.
+3. Diagnose the patient.
+4. Provide treatment.
+5. Generate billing information.
+
+### Outputs
+
+| Output | Description |
+|--------|-------------|
+| Medical Record | Stores treatment information. |
+| Prescription | Lists required medication. |
+| Billing Statement | Shows treatment costs. |
+
+---
+
+## 🧩 Main Components
+
+| Component | Purpose |
+|-----------|---------|
+| Electronic Medical Records (EMR) | Stores patient records. |
+| Appointment System | Manages appointments. |
+| Billing System | Calculates medical expenses. |
+| Laboratory System | Records laboratory test results. |
+
+---
+
+## 🌍 Environment
+
+External factors affecting the system include:
+
+- Government regulations
+- Healthcare policies
+- Medical equipment
+- Internet connection
+
+---
+
+## 💡 Summary
+
+A Hospital Information System improves healthcare by organizing patient information, supporting medical staff, and reducing errors during diagnosis, treatment, and billing.
+
+
+
+# 🎓 4. University Registration System
+
+## 📌 Overview
+
+A **University Registration System** is an information system that allows students to register for courses, view class schedules, check grades, and manage academic information online. It also helps universities organize student records, course offerings, and instructor assignments.
+
+This system reduces paperwork, improves accuracy, and makes course registration faster and more convenient for both students and university staff.
+
+### Real-world Examples
+
+- CMU Registration System
+- Student Information System (SIS)
+- Banner Student System
+
+---
+
+## 🔄 How the System Works
+
+```text
+Student
+    │
+    ▼
+Login
+    │
+    ▼
+Search Courses
+    │
+    ▼
+Select Courses
+    │
+    ▼
+Check Requirements
+    │
+    ▼
+Register
+    │
+    ▼
+Enrollment Confirmation
+```
+
+Students log into the system, search for available courses, and select the classes they want to take. The system checks prerequisites, seat availability, and schedule conflicts before confirming the registration.
+
+---
+
+## 👥 Stakeholders
+
+| Stakeholder | Responsibility | Why They Are Important |
+|-------------|----------------|------------------------|
+| Student | Registers for courses. | The main user of the system. |
+| Lecturer | Teaches courses and submits grades. | Provides academic instruction. |
+| Academic Advisor | Approves study plans and provides guidance. | Helps students register correctly. |
+| Registrar | Manages academic records. | Maintains student information. |
+| Administrator | Maintains the registration system. | Ensures the system operates smoothly. |
+
+---
+
+## 📥 Input → ⚙️ Process → 📤 Output
+
+### Inputs
+
+| Input | Description |
+|-------|-------------|
+| Student ID | Identifies the student. |
+| Course Selection | Indicates the courses to register. |
+| Semester Information | Specifies the academic term. |
+
+### Processes
+
+1. Verify student account.
+2. Check prerequisites.
+3. Check seat availability.
+4. Register selected courses.
+5. Update student records.
+
+### Outputs
+
+| Output | Description |
+|--------|-------------|
+| Enrollment Confirmation | Confirms successful registration. |
+| Class Schedule | Displays registered courses. |
+| Updated Student Record | Stores enrollment information. |
+
+---
+
+## 🧩 Main Components
+
+| Component | Purpose |
+|-----------|---------|
+| Student Portal | Allows students to manage registration. |
+| Academic Database | Stores student and course information. |
+| Registration System | Processes course enrollment. |
+| Authentication System | Verifies student identity. |
+
+---
+
+## 🌍 Environment
+
+External factors affecting the system include:
+
+- Internet connection
+- University academic policies
+- Course availability
+- Registration schedule
+
+---
+
+## 💡 Summary
+
+A University Registration System helps students register for courses while allowing universities to manage academic records efficiently. It ensures accurate enrollment, reduces paperwork, and supports academic planning.
+
+---
+
+# 🛒 5. Online Shopping System
+
+## 📌 Overview
+
+An **Online Shopping System** is an information system that allows customers to browse products, place orders, make payments, and track deliveries through a website or mobile application.
+
+It provides a convenient shopping experience while helping businesses manage products, inventory, and customer orders efficiently.
+
+### Real-world Examples
+
+- Shopee
+- Lazada
+- Amazon
+
+---
+
+## 🔄 How the System Works
+
+```text
+Customer
+    │
+    ▼
+Browse Products
+    │
+    ▼
+Add to Cart
+    │
+    ▼
+Checkout
+    │
+    ▼
+Payment
+    │
+    ▼
+Order Processing
+    │
+    ▼
+Delivery
+```
+
+Customers search for products, add items to the shopping cart, complete payment, and wait for delivery. The system manages inventory, payment verification, and shipping information throughout the process.
+
+---
+
+## 👥 Stakeholders
+
+| Stakeholder | Responsibility | Why They Are Important |
+|-------------|----------------|------------------------|
+| Customer | Purchases products. | Generates sales. |
+| Seller | Lists and manages products. | Supplies products to customers. |
+| Warehouse Staff | Packs and prepares orders. | Ensures products are ready for shipping. |
+| Delivery Company | Delivers purchased products. | Completes the delivery process. |
+| Administrator | Maintains the shopping platform. | Keeps the system running efficiently. |
+
+---
+
+## 📥 Input → ⚙️ Process → 📤 Output
+
+### Inputs
+
+| Input | Description |
+|-------|-------------|
+| Customer Information | Identifies the buyer. |
+| Product Selection | Indicates purchased items. |
+| Shipping Address | Specifies delivery location. |
+| Payment Details | Completes the purchase. |
+
+### Processes
+
+1. Search products.
+2. Add items to the cart.
+3. Verify payment.
+4. Process the order.
+5. Arrange delivery.
+
+### Outputs
+
+| Output | Description |
+|--------|-------------|
+| Order Confirmation | Confirms the purchase. |
+| Payment Receipt | Shows successful payment. |
+| Delivered Product | Customer receives the product. |
+
+---
+
+## 🧩 Main Components
+
+| Component | Purpose |
+|-----------|---------|
+| Shopping Website/App | Customer interface. |
+| Product Database | Stores product information. |
+| Payment Gateway | Processes payments securely. |
+| Inventory System | Manages product stock. |
+| Delivery Tracking | Tracks shipping status. |
+
+---
+
+## 🌍 Environment
+
+External factors affecting the system include:
+
+- Internet connection
+- Product availability
+- Shipping services
+- Payment systems
+
+---
+
+## 💡 Summary
+
+An Online Shopping System allows customers to purchase products from anywhere while helping businesses manage orders, inventory, payments, and deliveries efficiently.
+
+---
+
+# ✈️ 6. Airline Booking System
+
+## 📌 Overview
+
+An **Airline Booking System** is an information system that allows passengers to search for flights, reserve seats, make payments, and receive electronic tickets.
+
+The system helps airlines manage flight schedules, seat availability, passenger information, and ticket sales efficiently.
+
+### Real-world Examples
+
+- Thai Airways
+- AirAsia
+- Singapore Airlines
+- Expedia Flights
+
+---
+
+## 🔄 How the System Works
+
+```text
+Passenger
+    │
+    ▼
+Search Flights
+    │
+    ▼
+Select Flight
+    │
+    ▼
+Enter Passenger Information
+    │
+    ▼
+Payment
+    │
+    ▼
+Receive E-ticket
+    │
+    ▼
+Check-in
+```
+
+Passengers search for available flights, choose their preferred flight, enter passenger information, complete payment, and receive an electronic ticket. Before departure, they complete the check-in process.
+
+---
+
+## 👥 Stakeholders
+
+| Stakeholder | Responsibility | Why They Are Important |
+|-------------|----------------|------------------------|
+| Passenger | Books and travels on flights. | Main user of the system. |
+| Airline Staff | Manages bookings and check-in. | Supports passenger services. |
+| Pilot & Cabin Crew | Operate the flight safely. | Deliver transportation services. |
+| Payment Provider | Processes online payments. | Supports secure ticket purchases. |
+| Administrator | Maintains the booking system. | Ensures system reliability. |
+
+---
+
+## 📥 Input → ⚙️ Process → 📤 Output
+
+### Inputs
+
+| Input | Description |
+|-------|-------------|
+| Passenger Information | Identifies the traveler. |
+| Flight Selection | Specifies the chosen flight. |
+| Payment Details | Completes ticket purchase. |
+
+### Processes
+
+1. Search available flights.
+2. Check seat availability.
+3. Process payment.
+4. Generate an electronic ticket.
+5. Update passenger records.
+
+### Outputs
+
+| Output | Description |
+|--------|-------------|
+| Flight Confirmation | Confirms the booking. |
+| Electronic Ticket | Allows passengers to travel. |
+| Travel Itinerary | Shows flight details. |
+
+---
+
+## 🧩 Main Components
+
+| Component | Purpose |
+|-----------|---------|
+| Booking Website/App | Allows passengers to book flights. |
+| Flight Database | Stores flight schedules and seat information. |
+| Payment Gateway | Processes online payments. |
+| Ticketing System | Generates electronic tickets. |
+
+---
+
+## 🌍 Environment
+
+External factors affecting the system include:
+
+- Weather conditions
+- Airport operations
+- Government regulations
+- Internet connection
+
+---
+
+## 💡 Summary
+
+An Airline Booking System helps passengers book flights easily while supporting airlines in managing schedules, reservations, and ticket sales efficiently.
+
+---
+
+# 📊 Comparison of All Systems
+
+| System | Main User | Main Goal | Example |
+|---------|-----------|-----------|---------|
+| Food Delivery System | Customer | Deliver food quickly | GrabFood, foodpanda |
+| Hotel Reservation System | Guest | Reserve hotel rooms | Agoda, Booking.com |
+| Hospital Information System | Patient | Manage healthcare information | HIS, EMR |
+| University Registration System | Student | Register for courses | CMU Registration |
+| Online Shopping System | Customer | Purchase products online | Shopee, Lazada |
+| Airline Booking System | Passenger | Book flights | AirAsia, Thai Airways |
+
+---
+
+# 📖 Final Conclusion
+
+Although these six information systems serve different purposes, they all follow the same basic concept of **Input → Process → Output (IPO)**. Each system collects information from users, processes the data, and produces useful results or services.
+
+They also share common components such as hardware, software, databases, networks, and people. Understanding these common concepts makes it easier to analyze and compare different information systems in both academic studies and real-world applications.
+
+
+
